@@ -16,6 +16,7 @@ fonttools==4.67.0
 formulaic==1.2.2
 google-crc32c==1.9.0
 h5py==3.16.0
+harmonypy==0.0.10
 interface_meta==2.0.1
 ipykernel==7.4.0
 ipython==9.17.1
